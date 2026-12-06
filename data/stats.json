@@ -1,0 +1,62 @@
+[
+  {
+    "session_id": "2026-04-23 00:31:57",
+    "start_time": "2026-04-23 00:31:57",
+    "end_time": "2026-04-23 00:32:46",
+    "duration_secs": 49.7,
+    "avg_distance_cm": 39.9,
+    "avg_bpm": 36.1,
+    "breaks_taken": 0,
+    "total_blinks": 300
+  },
+  {
+    "session_id": "2026-04-23 00:33:02",
+    "start_time": "2026-04-23 00:33:02",
+    "end_time": "2026-04-23 00:34:13",
+    "duration_secs": 71.0,
+    "avg_distance_cm": 43.8,
+    "avg_bpm": 66.2,
+    "breaks_taken": 0,
+    "total_blinks": 300
+  },
+  {
+    "session_id": "2026-04-23 00:34:34",
+    "start_time": "2026-04-23 00:34:34",
+    "end_time": "2026-04-23 00:35:04",
+    "duration_secs": 30.0,
+    "avg_distance_cm": 0.0,
+    "avg_bpm": 9.8,
+    "breaks_taken": 0,
+    "total_blinks": 300
+  },
+  {
+    "session_id": "2026-04-23 00:43:10",
+    "start_time": "2026-04-23 00:43:10",
+    "end_time": "2026-04-23 00:43:44",
+    "duration_secs": 34.1,
+    "avg_distance_cm": 49.5,
+    "avg_bpm": 49.8,
+    "breaks_taken": 0,
+    "total_blinks": 300
+  },
+  {
+    "session_id": "2026-04-23 00:44:07",
+    "start_time": "2026-04-23 00:44:07",
+    "end_time": "2026-04-23 00:44:08",
+    "duration_secs": 0.9,
+    "avg_distance_cm": 0.0,
+    "avg_bpm": 0.0,
+    "breaks_taken": 0,
+    "total_blinks": 21
+  },
+  {
+    "session_id": "2026-04-23 00:44:11",
+    "start_time": "2026-04-23 00:44:11",
+    "end_time": "2026-04-23 00:44:27",
+    "duration_secs": 15.8,
+    "avg_distance_cm": 53.7,
+    "avg_bpm": 0.0,
+    "breaks_taken": 0,
+    "total_blinks": 9
+  }
+]

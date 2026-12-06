@@ -1,0 +1,28 @@
+# iHealth — Python dependencies (target: Python 3.12, Windows 10/11)
+# Install with:  python -m pip install -r requirements.txt
+
+# Computer vision.
+# IMPORTANT: OpenCV 5.x removed cv2.CascadeClassifier and the bundled Haar
+# cascade files that iHealth uses (fallback detector), so we stay on 4.x.
+# We use the *contrib* build because MediaPipe depends on it; installing both
+# opencv-python and opencv-contrib-python puts two copies of cv2 in the same
+# folder — if you have opencv-python installed, uninstall it first:
+#     python -m pip uninstall -y opencv-python
+opencv-contrib-python>=4.8,<5
+
+# AI eye tracking (Phase 3): MediaPipe Face Landmarker, Tasks API.
+# Pinned to the version iHealth was tested with (Windows wheels available).
+# The model file is bundled in assets/models/face_landmarker.task.
+mediapipe==1.2.3
+
+# GUI framework
+kivy>=2.3,<3
+
+# Numerical arrays (also required by OpenCV)
+numpy>=1.26
+
+# Storage uses Python's built-in sqlite3 module (no install needed).
+
+# ── Development / testing only ────────────────────────────────────────────
+pytest>=8
+# matplotlib is installed with mediapipe; tools/evaluate_video.py --plot uses it.
